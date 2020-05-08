@@ -69,6 +69,6 @@ NOTE: In terms of color and atmosphere Tokyo42 doesn't match what I'm going for 
 
 ***
 
-#Notes
+# Notes
 
 Bunnyhop9 - make inner building under construction. Rebar, steel beams, etc. orange = outside wall
