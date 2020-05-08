@@ -8,3 +8,5 @@ The core idea of the game is that the player has tools such as portals and anti-
 - [Weekly Meetings](https://github.com/oneleif/JumpingJax/wiki/Weekly-Meeting-notes)
 - [How to Contribute]()
 - [Design Inspiration]()
+- [How to help]()
+- [Goals and Roadmaps]()
