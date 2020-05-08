@@ -1,6 +1,6 @@
 Welcome to the JumpingJax wiki!
 
-This wiki holds information regarding:
-- [Weekly Meetings]()
+## Table of Contents
+- [Weekly Meetings](https://github.com/oneleif/JumpingJax/wiki/Weekly-Meeting-notes)
 - [How to Contribute]()
 - [Design Inspiration]()
