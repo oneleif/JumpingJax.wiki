@@ -14,4 +14,4 @@ If you have any questions feel free to email us at: oneleifdev@gmail.com or thro
 - [How to Contribute]()
 - [Design Inspiration]()
 - [How to help]()
-- [Goals and Roadmaps]()
+- [Goals and Roadmaps](https://github.com/oneleif/JumpingJax/wiki/Goals-and-Roadmaps)
