@@ -11,7 +11,7 @@ If you have any questions feel free to email us at: oneleifdev@gmail.com or thro
 
 ## Table of Contents
 - [Weekly Meetings](https://github.com/oneleif/JumpingJax/wiki/Weekly-Meeting-notes)
-- [How to Contribute]()
+- [How to Contribute](https://github.com/oneleif/JumpingJax/wiki/How-to-Contribute)
 - [Design Inspiration]()
 - [How to help]()
 - [Goals and Roadmaps](https://github.com/oneleif/JumpingJax/wiki/Goals-and-Roadmaps)
