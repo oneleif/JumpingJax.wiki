@@ -28,7 +28,8 @@ Environment and art style cues are adapted from those in [Vextin/Austin's Wiki](
 
 ![image](https://i.pinimg.com/564x/78/61/12/786112c68eb363bf7a5076a1af6bd916.jpg)
 ![image](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/b5227b28605433.55c911ab4c40c.png)
-
+![image](https://i.pinimg.com/originals/3e/0d/ea/3e0deaf615d289f7d65886171c52a209.jpg)
+![image](https://i.pinimg.com/originals/6f/90/ea/6f90ea948578959ee5b001fe1fd6493d.jpg)
 
 ### My Work
 I find modeling something is easier for me if I know what I'm trying to do before going in, and I spend less time on models I might not like/use in the end.
