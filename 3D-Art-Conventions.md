@@ -16,6 +16,8 @@ Make sure you're using an appropriate scale for your model. In blender, one unit
 
 #### Low-poly look
 
-The low-poly, stylized look can be achieved through this process:
+The low-poly, stylized look can be achieved through the process in this video:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/D46dHe8Lo9Y" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![Low poly vid](https://img.youtube.com/vi/D46dHe8Lo9Y/0.jpg)](https://www.youtube.com/watch?v=D46dHe8Lo9Y)
+
+...(click it)
