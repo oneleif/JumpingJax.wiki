@@ -37,8 +37,6 @@ Environment and art style cues are adapted from those in [Vextin/Austin's Wiki](
 ![image](https://i.pinimg.com/originals/6f/90/ea/6f90ea948578959ee5b001fe1fd6493d.jpg)
 
 ### My Work
-I find modeling something is easier for me if I know what I'm trying to do before going in, and I spend less time on models I might not like/use in the end.
-
 
 
 ![image.car](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/81bf3dc7-0a58-412b-93e8-d7325e6aaefb/ddxfc2q-795f2621-d4f7-4468-8daf-42d69e79071c.png/v1/fill/w_1192,h_670,q_70,strp/car_day_by_tealflight_ddxfc2q-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOiIsImlzcyI6InVybjphcHA6Iiwib2JqIjpbW3siaGVpZ2h0IjoiPD03MjAiLCJwYXRoIjoiXC9mXC84MWJmM2RjNy0wYTU4LTQxMmItOTNlOC1kNzMyNWU2YWFlZmJcL2RkeGZjMnEtNzk1ZjI2MjEtZDRmNy00NDY4LThkYWYtNDJkNjllNzkwNzFjLnBuZyIsIndpZHRoIjoiPD0xMjgwIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.MollzSMvAuKYTLOp6FCHWhtNTWyRfznee-Wz7O3IPoM)
