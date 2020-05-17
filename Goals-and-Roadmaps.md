@@ -29,11 +29,13 @@ This milestone is to plan for the future: bug fixed, a dev console, etc.
   - should have as much of the UI functionality tested as possible
 
 ### 0.6
-This milestone focuses on making a Level Editor:
-- add in prefabbed assets, textures, etc
-- we want players to be able to make their own levels
-- we want players to be able to place, move, scale, and rotate object
-- it needs to be very clear how each object works: for example the green tiles that reset the player should be explained
+This milestone focuses Steam Integration and Level Design
+#### steam integration:
+- should have achievements
+- should have a way to upload player-made maps to the workshop
+- should be able to download player made maps and play them
+#### level design:
+- lay out an open world level design for collecting technology parts
 
 ### 0.7
 This milestone focuses on a tutorial refactor
@@ -46,10 +48,11 @@ This milestone focuses on a tutorial refactor
 
 
 ### 0.8 
-This milestone focuses on steam integration:
-- should have achievements
-- should have a way to upload player-made maps to the workshop
-- should be able to download player made maps and play them
+This milestone focuses on making a Level Editor:
+- add in prefabbed assets, textures, etc
+- we want players to be able to make their own levels
+- we want players to be able to place, move, scale, and rotate object
+- it needs to be very clear how each object works: for example the green tiles that reset the player should be explained
 
 ### 1.0
 - release after extensive testing
