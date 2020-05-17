@@ -11,6 +11,11 @@ It even lets the tutorial fit into the narrative as it’s basically the dog’s
 
 Each "level" is a series of checkpoints where your dog is leading you to find new technological components that build a piece of hardware to unlock a new mechanic. For example, the first series of levels is just walking about to find the components for anti-friction boots that allow you to bunny hop. The second level is bunnyhopping to find the components to build a portal gun, etc
 
+Interacting with the dog gives a few options:
+- pet the dog
+- play with the dog
+- ask the dog for information about where to go
+
 ## Version planning:
 ### 0.5
 This milestone is to plan for the future: bug fixed, a dev console, etc.
