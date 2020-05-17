@@ -1,5 +1,9 @@
 # References
 
+https://wiki.guildwars2.com/wiki/Main_Page
+https://wiki.guildwars2.com/wiki/Category:Game_mechanics
+https://wiki.guildwars2.com/wiki/Fractals_of_the_Mists
+
 Environment and art style cues are adapted from those in [Vextin/Austin's Wiki](https://github.com/ambid17/JumpingJax/wiki/Austin%27s-3D-Art-Board) at the moment.
 
 [Steve Roe (Instagram)](https://www.instagram.com/steveroe_/?hl=en) > [Portfolio](https://bysteveroe.netlify.app/photography-portfolio)
