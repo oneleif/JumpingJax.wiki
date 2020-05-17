@@ -1,0 +1,4 @@
+- Glider
+- Wall walking boots
+- Interactable objects?
+- air vents that shoot you up in the air
