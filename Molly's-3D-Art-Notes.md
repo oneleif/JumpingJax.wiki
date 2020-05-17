@@ -21,6 +21,11 @@ Environment and art style cues are adapted from those in [Vextin/Austin's Wiki](
 ![image](https://pbs.twimg.com/media/CFkVxjrWEAA4gGI?format=png&name=medium)
 
 
+## Architecture Inspo
+
+![image](https://i.pinimg.com/564x/5a/63/76/5a6376dc7bd42d1d5fa5fd5c5664404f.jpg)
+![image](https://i.pinimg.com/564x/25/f3/19/25f319e332e5d2c7950be0c59ba87599.jpg)
+
 
 ## Jumping Jax Notes
 
