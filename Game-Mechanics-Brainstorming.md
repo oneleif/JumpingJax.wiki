@@ -16,3 +16,4 @@
 - iron man suit to fly around
 - easter eggs:
   - the corgi has hidden bones all over the map, find them to get achievements
+- challenge mode: once you beat the game you can open a map and teleport to any of the districts
