@@ -17,3 +17,4 @@
 - easter eggs:
   - the corgi has hidden bones all over the map, find them to get achievements
 - challenge mode: once you beat the game you can open a map and teleport to any of the districts
+- story mode: as you complete it, the map unlocks more places to teleport to it, and there's fog on places you haven't visited
