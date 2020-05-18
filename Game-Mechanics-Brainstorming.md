@@ -14,3 +14,5 @@
 - platform manipulator (it allows you to move platforms a certain amount until it runs out of energy)
 - drone that you pilot and acts as a platform
 - iron man suit to fly around
+- easter eggs:
+  - the corgi has hidden bones all over the map, find them to get achievements
