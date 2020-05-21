@@ -4,7 +4,7 @@ In order to publish and integrate a game to Steam we need to follow a few import
 
 ## Join the Steamworks distribution program
 
-Not sure but I think we need to do it. Basically we need to fill some paperwork, pay the fee (it's 100$ per game). For more details I'll have some links below.
+To use Steamworks.NET you must already be a Steamworks developer. Basically we need to fill some paperwork, pay the fee (it's 100$ per game). For more details I'll have some links below.
 
 ### Links:
 https://partner.steamgames.com/steamdirect
