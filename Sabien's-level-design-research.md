@@ -12,6 +12,7 @@
 - to get the story started, maybe the player interacts with a childhood friend, who's curious about the outside world, which plants the seed to confront your father about the situation... Which then gives you the idea to escape when he won't budge.
 - as far as escaping goes, there can be a few ways about it. Jumping off of the biggest building and gliding over the walls.. Figuring out a way to get the walls open, and walk right out..
 - maybe the city is a series of circular walls, and you have to use a specific mechanic to get outside of each one to explore the rest of the city... and when that isn't enough you have to escape the massive outer wall.
+- the player has a personal teleporter (maybe like a smartwatch) your father built, that when you're in danger, teleports you to your last checkpoint
 
 ## Research
 - this cluster truck review has a lot of great insight: https://gamecritics.com/daniel-weissenberger/clustertruck-review/
