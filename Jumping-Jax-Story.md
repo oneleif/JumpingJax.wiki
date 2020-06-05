@@ -12,3 +12,6 @@ In this timeline, flight was never thought of until recently? Or maybe flight wa
 To get there, you’ll first need to learn how to surf, as all of the walls are sloped to prevent anyone from scaling the sides of it. To surf you have to get mag-lev boots (which allow you to surf on anything metal?). To get the maglev boots, you have to go to the poorest part of the city, and buy them from the town’s only black market dealer. You get the boots and the situation turns hostile, lucky for you, all of the roof’s are metal so you have to learn to run from the hostile and surf away, as you can’t show them you have a portal gun, or it would alert your father to your stealing. 
 
 So you have the boots, now you have to solve tons of puzzles to climb to the top of this massive building, you glide out of the city to find absolutely perfect nature preserved. It feels like home. Even your dog (that somehow came with) loves it.
+
+
+However, the story ends with you realizing that you have to go back and fix the city, and let everyone know about the glory of the outside
