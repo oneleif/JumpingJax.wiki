@@ -14,4 +14,6 @@ To get there, you’ll first need to learn how to surf, as all of the walls are 
 So you have the boots, now you have to solve tons of puzzles to climb to the top of this massive building, you glide out of the city to find absolutely perfect nature preserved. It feels like home. Even your dog (that somehow came with) loves it.
 
 
-However, the story ends with you realizing that you have to go back and fix the city, and let everyone know about the glory of the outside
+However, the story ends with you realizing that you have to go back and fix the city, and let everyone know about the glory of the outside.
+
+This leaves room for a sequel ;)
