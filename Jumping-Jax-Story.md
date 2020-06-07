@@ -17,3 +17,12 @@ So you have the boots, now you have to solve tons of puzzles to climb to the top
 However, the story ends with you realizing that you have to go back and fix the city, and let everyone know about the glory of the outside.
 
 This leaves room for a sequel ;)
+
+
+# Iteration 2
+The player wakes up in their bed to a storm and one of the Balcony doors slamming open from wind (assuming the character lives high up in a castle)... the player wakes up and goes to shut the doors, but hears thunder and steps out on the balcony to observe. The player sees a lightning strike far away in the city, and faintly hears screams, as well as the faint glow of fire. You climb up the side of the building to the roof of the west wing of the palace. From the top of the palace you can see a massive fire has broken out, just outside the main palace walls.
+
+
+
+
+ She jumps down from the balcony and tries to leave the castle, but gets stopped when she hits a sensor (or walks in front of a camera)... her father comes down and scolds her, and they talk about why she’s not allowed outside the castle, because he doesn’t want her to get hurt (really he doesn’t want her to see the shitty state of the world)... but the player refuses and wants to help... cue the player sneaking out and running along the roof, and jumping over the fence to a nearby building.
