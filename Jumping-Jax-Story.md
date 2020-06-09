@@ -25,3 +25,9 @@ The player wakes up in their bed to a storm and one of the Balcony doors slammin
 
 # Iteration 3
 Your father takes you on a walk across the palace walls to see the city and talk about how you will one day be the queen of the city, but that royalty never leaves the palace
+
+
+# Iteration 4
+The walls are separating the poor from the rich, and the inner walls are more technologically advanced. Each caste doesn't know about their lifestyles. There are physical walls separating the castes.
+
+The reason the walls are there: when your father came into power, he created this giant monstrous mechanical contraption that destroyed the poor parts of the city. He used this as an excuse to build walls and keep the city under lock and key. The end of the story is the player finding this giant machine, and realizing your father's misdeeds. You operate the mechanical beast to knock down the walls. You hop out of the machine and yell to everyone about the lies that have been told.
