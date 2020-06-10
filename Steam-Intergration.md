@@ -90,6 +90,8 @@ Steam tags help Steam classify your game, which will help choose where our game 
 
 Since we will have that level editor, we want players to make their own maps, score them if they are any good, upload and download them. Customizable characters, skins and so on...
 
+How to make the level editor work with the workshop: https://api.fragsurf.com/map-editor/setting-up-the-map-editor
+
 ## Developer Page
 
 When someone likes the game, they can follow this page and get updates about this and future games.
