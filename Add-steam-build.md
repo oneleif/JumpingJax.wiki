@@ -24,3 +24,4 @@
 - `edit steamworks settings` > `steampipe` > `builds`
 - `preview changes` on the new build > set it to default
 - delete the old build
+- publish game
