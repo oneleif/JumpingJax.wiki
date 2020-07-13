@@ -19,3 +19,4 @@ Meeting table of contents:
 
 ## Goals of the next meeting (7/13/2020):
 - maybe two different game modes: story, and speed run. story has the intense graphics and speed run is set to be minimalistic
+- finalize theme options
