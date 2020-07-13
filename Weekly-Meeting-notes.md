@@ -16,3 +16,6 @@ Meeting table of contents:
 - plan out any other components we can pull out into their own plugins. I'm thinking we can pull out the Portals, and movement mechanics into their own plugins so we can use them in other projects
 - if the game is gonna be open world, we need to discuss how a level editor would work
 - talk about getting more specialized roles onto the project finding maybe: sound designer, level designer, etc
+
+## Goals of the next meeting (7/13/2020):
+- maybe two different game modes: story, and speed run. story has the intense graphics and speed run is set to be minimalistic
