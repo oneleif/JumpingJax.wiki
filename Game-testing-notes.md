@@ -15,3 +15,5 @@
 
 - hop 9: talk about air strafing, shorten it up
 - level selection is out of order
+
+- add intermittent levels for each skill
