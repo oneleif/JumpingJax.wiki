@@ -17,3 +17,5 @@
 - level selection is out of order
 
 - add intermittent levels for each skill
+
+- use portals to scout whats ahead of you
