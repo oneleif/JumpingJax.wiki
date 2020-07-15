@@ -19,3 +19,5 @@
 - add intermittent levels for each skill
 
 - use portals to scout whats ahead of you
+
+- portal 5 jumps are too hard
