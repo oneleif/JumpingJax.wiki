@@ -20,3 +20,31 @@ Meeting table of contents:
 ## Goals of the next meeting (7/13/2020):
 - maybe two different game modes: story, and speed run. story has the intense graphics and speed run is set to be minimalistic
 - finalize theme options
+- Checkpoint see through walls 
+- Good first issue for new devs
+- Z-fog 
+- Fog volume for pits
+- Speedrun mode
+- Chromatic aberration 
+- Subtle & toggle
+- Based on speed!
+- Level designer position open
+- Custom crosshairs
+- Shorten character?
+- Circularize portals
+- Varying wall heights
+- Faux buildings
+
+## Future work
+3D Team:
+Austin:
+Character model
+2D Team:
+Molly:
+Icons
+Shervin:
+Corgi
+Marla:
+Cubes
+
+
