@@ -38,13 +38,13 @@ Meeting table of contents:
 ## Future work
 3D Team:
 Austin:
-Character model
+- Character model
 2D Team:
 Molly:
-Icons
+- Icons
 Shervin:
-Corgi
+- Corgi
 Marla:
-Cubes
+- Cubes
 
 
