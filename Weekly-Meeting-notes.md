@@ -47,4 +47,7 @@ Shervin:
 Marla:
  Cubes
 
-
+# Next meeting topics:
+- portal indicator, could be cool if the live indicators were on the gun
+- some sort of location indicator around the cursor that point toward the location of the portals maybe? Kind of like directional damage indicators in some games
+- Will the portal gun have any sort of model?
