@@ -17,3 +17,12 @@
 
 ## Research
 - this cluster truck review has a lot of great insight: https://gamecritics.com/daniel-weissenberger/clustertruck-review/
+
+
+## Current things to look at
+- check point mesh/ material
+- different color for last checkpoint
+- collectables
+- fog?
+- new material for circuit board
+- portal wall material
