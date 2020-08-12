@@ -28,3 +28,4 @@
 - portal wall material
 - wall material > https://www.pinterest.com/pin/364650901061890064/?d=t&mt=login
 maybe make it a procedural mesh that can be wavy
+- floor material: https://www.pinterest.com/pin/46443439886015456/   or a see through material to make you feel like you're in the sky
