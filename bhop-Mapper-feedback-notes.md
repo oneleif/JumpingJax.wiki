@@ -36,3 +36,4 @@ KarMac:
 
 ## Notes
 - keep the maps visually simple at the beginning since you will need to flick your camera a bunch to gain speed
+- need to have seamless transitions between parts of the levels to change cube colors or wall textures... could pair this with music
