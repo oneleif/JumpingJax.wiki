@@ -33,3 +33,6 @@ KarMac:
 - bhop_kz_mix_journeys - just gonna include this one since it's pretty fun. contains an unfortunate skip but it's whatever. Very unique because instead of there being bhop blocks, you just have walls to avoid, and the floor is constantly pushing you along https://www.youtube.com/watch?v=zAAJGhTJXRo
 - quiet2 - https://www.youtube.com/watch?v=Emy7z9I4U04 dark maps are difficult to make so this map is pretty great in that aspect
 - bhop_greenglow https://www.youtube.com/watch?v=EchlILXVQvM this map has a few intended skips
+
+## Notes
+- keep the maps visually simple at the beginning since you will need to flick your camera a bunch to gain speed
