@@ -34,6 +34,9 @@ KarMac:
 - quiet2 - https://www.youtube.com/watch?v=Emy7z9I4U04 dark maps are difficult to make so this map is pretty great in that aspect
 - bhop_greenglow https://www.youtube.com/watch?v=EchlILXVQvM this map has a few intended skips
 
+## good maps for learning
+- bhop_arcane_v1, bhop_bfur, bhop_freedompuppies, any of the stref or altic maps,  bhop_sqee, bhop_eazy_v2
+
 ## Notes
 - keep the maps visually simple at the beginning since you will need to flick your camera a bunch to gain speed
 - need to have seamless transitions between parts of the levels to change cube colors or wall textures... could pair this with music
