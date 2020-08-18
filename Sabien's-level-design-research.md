@@ -34,3 +34,9 @@ maybe make it a procedural mesh that can be wavy
 ## cool maps 
 - bhop_surf_qvo_v2
 - bhop_lightsout
+- bhop_jumalauta
+
+
+## Level component ideas
+- giant shark tanks
+- special fx interactions: https://assetstore.unity.com/packages/vfx/shaders/sci-fi-spheric-fx-pack-95835
